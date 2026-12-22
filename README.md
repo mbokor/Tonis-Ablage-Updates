@@ -8,7 +8,11 @@ Dieses öffentliche Repository ist die Anlaufstelle für **Downloads, Updates, F
 
 Freigegebene Installationsdateien werden unter [Releases](https://github.com/mbokor/Tonis-Ablage-Updates/releases) bereitgestellt.
 
-**Aktueller Stand:** Hier ist noch keine öffentliche Installationsdatei veröffentlicht. Die automatische Aktualisierung beim App-Start ist noch in Vorbereitung.
+**Aktuelle Mac-Version: [4.0.2 herunterladen](https://github.com/mbokor/Tonis-Ablage-Updates/releases/tag/v4.0.2).**
+
+Tonis Ablage beenden, `Tonis-Ablage.dmg` öffnen und die App in **Programme** ziehen; eine ältere Fassung ersetzen. Danach aus Programme starten. Ab Version 4.0.2 prüft die App bei jedem Start vor dem Öffnen des Archivs auf neue Versionen und installiert diese mit digitaler Signaturprüfung. Für Updates ist kein GitHub-Konto nötig. Unter **Einstellungen → Updates** lässt sich die Startprüfung ausschalten.
+
+Die öffentliche Ausgabe enthält kein Entwicklerfoto. Handbuch und Changelog samt freigegebenen Beispiel-Screenshots liegen dem Download bei und sind über **Hilfe** auch direkt in der App verfügbar.
 
 ## Fehler melden oder Wünsche einreichen
 

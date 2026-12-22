@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Tonis Ablage – Mac-Updates</title>
+    <item>
+      <title>Tonis Ablage 4.0.2</title>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/mbokor/Tonis-Ablage-Updates/releases/download/v4.0.2/Tonis-Ablage.dmg" length="82484339" type="application/octet-stream" sparkle:version="67" sparkle:shortVersionString="4.0.2" sparkle:edSignature="WVLCi5caz9Y16o6d6MYSLzfjwHEG9WbSYko+Y5d5qKla0T26DEsmD4QOHMcXgg9VXzvd7CC8cmc6+UOy/41BAA==" />
+    </item>
+  </channel>
+</rss>
