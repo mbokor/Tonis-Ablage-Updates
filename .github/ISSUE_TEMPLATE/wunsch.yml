@@ -1,0 +1,26 @@
+name: Funktionswunsch
+description: Eine Verbesserung für Tonis Ablage vorschlagen
+title: "[Wunsch] "
+body:
+  - type: markdown
+    attributes:
+      value: "Dieser Vorschlag ist öffentlich. Bitte keine persönlichen Dokumente oder Zugangsdaten hinzufügen."
+  - type: textarea
+    id: need
+    attributes:
+      label: Was möchtest du erledigen?
+      description: Beschreibe die Aufgabe und was heute dabei fehlt.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Gewünschte Funktion
+      description: Wie sollte die Bedienung aus deiner Sicht funktionieren?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Weitere Hinweise
+      description: Optional, zum Beispiel die verwendete App-Version.
