@@ -3,9 +3,9 @@
   <channel>
     <title>Tonis Ablage – Mac-Updates</title>
     <item>
-      <title>Tonis Ablage 4.0.14</title>
+      <title>Tonis Ablage 4.0.15</title>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/mbokor/Tonis-Ablage-Updates/releases/download/v4.0.14/Tonis-Ablage.dmg" length="90996096" type="application/octet-stream" sparkle:version="79" sparkle:shortVersionString="4.0.14" sparkle:edSignature="NnHPDX0SL9xZXTzwfQuO1VuLiixCYwLA4kOfFMtx01qv3ECexrlJNrEzJXVaJrzuDO9Vn/mibi0RsuPq3pEZAw==" />
+      <enclosure url="https://github.com/mbokor/Tonis-Ablage-Updates/releases/download/v4.0.15/Tonis-Ablage.dmg" length="90991104" type="application/octet-stream" sparkle:version="80" sparkle:shortVersionString="4.0.15" sparkle:edSignature="tLuIJNNxd74UV9WRzIwO4YuIVLFHzIF5/IaccRGjUmoV3kHWluQNZxm1WtTiSu00/q8/BWsFUKQuW3E6O9zBCw==" />
     </item>
   </channel>
 </rss>
